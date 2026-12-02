@@ -1,0 +1,29 @@
+[41124:3716:1125/170848.533:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[41124:44792:1125/170848.932:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[41124:3716:1125/170849.137:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[27240:10848:1125/170909.199:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-A0569392468EA63B71042F5DF51FB65A will be ignored
+[12084:36328:1125/170911.520:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[41124:22096:1125/170911.654:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[18028:24200:1125/170915.053:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[18028:40368:1125/170915.147:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[18028:40368:1125/170915.147:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[18028:40368:1125/170915.148:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[41124:22096:1125/170916.534:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[41124:22096:1125/170917.187:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[41124:3716:1125/170917.195:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[41124:3716:1125/170917.196:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[41124:3716:1125/170917.196:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[41124:3716:1125/170917.196:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[39244:19892:1125/170918.838:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[39244:27352:1125/170919.051:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[39244:27352:1125/170919.051:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[39244:27352:1125/170919.052:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[12084:36328:1125/170922.884:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[39244:19892:1125/170931.228:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[39244:19892:1125/170931.296:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[39244:27352:1125/170931.433:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[39244:27352:1125/170931.434:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[39244:27352:1125/170931.435:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[12084:36328:1125/170932.032:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[39252:15944:1125/171145.896:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[41124:3716:1125/185008.216:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

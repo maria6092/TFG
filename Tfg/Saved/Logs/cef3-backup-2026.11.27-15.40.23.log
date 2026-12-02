@@ -1,0 +1,79 @@
+[34012:29672:1126/133037.602:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[34012:33992:1126/133037.936:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[34012:29672:1126/133038.078:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[30476:11356:1126/133046.217:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-9F335A22C898522EC75722EF0FCC856E will be ignored
+[36252:2684:1126/133048.056:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[36252:23072:1126/133048.094:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[36252:23072:1126/133048.095:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[36252:23072:1126/133048.095:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[30424:11204:1126/133048.259:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[30424:11204:1126/133048.301:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[34012:4556:1126/133048.401:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[34012:29672:1126/133053.063:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[34012:29672:1126/133053.063:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[34012:29672:1126/133053.063:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[34012:29672:1126/133053.063:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[34012:4556:1126/133053.073:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
+[4180:6264:1126/133053.476:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[4180:6248:1126/133053.622:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[4180:6248:1126/133053.622:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[4180:6248:1126/133053.622:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[4180:6264:1126/133056.250:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[30424:11204:1126/133103.083:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[30424:11204:1126/133113.524:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[23332:34824:1126/133302.739:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[30424:11204:1126/144102.731:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[34012:4556:1126/144102.992:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[30424:11204:1126/144103.549:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[30424:11204:1126/144114.112:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[30424:11204:1126/144125.838:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[34012:4556:1126/144719.451:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[30424:22404:1126/154305.877:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[34012:24852:1126/154305.917:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[30424:11204:1126/154317.763:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[30424:11204:1126/154318.412:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[30424:11204:1126/154328.187:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[34012:27688:1126/165412.577:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[30424:31104:1126/165412.611:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[30424:11204:1126/172205.820:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[30424:11204:1126/172206.585:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[30424:11204:1126/172216.815:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[30424:11204:1126/172230.156:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[30424:11204:1126/172538.523:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -101
+[34012:4556:1126/172542.216:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[34012:4556:1126/181109.636:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[30424:11204:1126/184233.541:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[30424:11204:1126/184233.576:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[30424:11204:1126/184247.584:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[30424:11204:1126/184300.273:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[34012:4556:1126/185346.951:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[34012:4556:1126/201549.480:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[34012:4556:1126/212053.105:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[34012:4556:1126/212418.188:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[34012:4556:1126/215905.561:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[34012:4556:1126/235113.586:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[34012:4556:1126/235117.856:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[34012:4556:1126/235222.671:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[34012:4556:1126/235229.040:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[34012:4556:1127/000248.747:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[34012:4556:1127/005548.630:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[34012:29672:1127/005711.722:ERROR:device_event_log_impl.cc(196)] [00:57:11.417] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: No se ha encontrado el elemento. (0x490)
+[34012:29672:1127/005711.722:ERROR:device_event_log_impl.cc(196)] [00:57:11.419] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: No se ha encontrado el elemento. (0x490)
+[34012:29672:1127/005711.723:ERROR:device_event_log_impl.cc(196)] [00:57:11.544] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: No se dispone de más datos. (0x103)
+[34012:29672:1127/005711.723:ERROR:device_event_log_impl.cc(196)] [00:57:11.546] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: No se dispone de más datos. (0x103)
+[30424:11204:1127/115600.746:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[30424:11204:1127/115611.985:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[30424:11204:1127/115624.716:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[34012:27688:1127/122425.093:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[30424:16416:1127/122425.120:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[34012:27688:1127/163635.634:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[30424:16416:1127/163635.638:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[34012:24852:1127/163638.863:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[34012:24852:1127/163639.212:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[30424:31104:1127/163639.478:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[34012:27688:1127/163639.483:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[34012:27688:1127/163639.509:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[30424:16416:1127/163639.576:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[34012:27688:1127/163639.646:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[30424:16416:1127/163639.654:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[34012:29672:1127/164023.896:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
