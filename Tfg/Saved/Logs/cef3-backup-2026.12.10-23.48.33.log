@@ -1,0 +1,47 @@
+[17976:11272:1210/142659.648:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[17976:18080:1210/142659.969:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[17976:11272:1210/142700.107:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[16716:37024:1210/142708.581:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-35258E27182C1382657C79D78D204C22 will be ignored
+[40548:34760:1210/142709.395:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[40548:29688:1210/142709.446:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[40548:29688:1210/142709.447:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[40548:29688:1210/142709.447:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[17976:17844:1210/142709.671:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[17976:11272:1210/142709.762:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[17976:11272:1210/142709.762:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[17976:11272:1210/142709.762:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[17976:11272:1210/142709.762:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[17976:17844:1210/142709.806:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[19236:33000:1210/142714.129:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[19236:11596:1210/142714.204:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[19236:11596:1210/142714.204:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[19236:11596:1210/142714.204:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[19236:33000:1210/142717.590:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[43236:23984:1210/142923.573:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[33500:11976:1210/175123.096:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[17976:18080:1210/175123.111:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[33500:25944:1210/181745.453:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[17976:18080:1210/181745.457:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[17976:18080:1210/181750.468:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[33500:25944:1210/181750.480:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[17976:18080:1210/181800.483:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[33500:35040:1210/181800.503:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[17976:18080:1210/181820.487:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[33500:25944:1210/181820.518:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[17976:34712:1210/181901.121:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[33500:25944:1210/181901.197:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[17976:18080:1210/181901.490:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[33500:35040:1210/181901.496:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[17976:34712:1210/181901.699:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[33500:35040:1210/181901.714:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[33500:25944:1210/192616.100:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[17976:18080:1210/192616.115:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[17976:34712:1210/220433.670:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[33500:25944:1210/220434.102:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[17976:34712:1210/220434.519:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[33500:35040:1210/220434.521:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[33500:35040:1210/220434.589:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[17976:34712:1210/220434.595:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[17976:18080:1210/220434.640:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[33500:25944:1210/220434.641:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[17976:11272:1211/004833.296:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

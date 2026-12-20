@@ -1,0 +1,27 @@
+[46748:42968:1206/200234.084:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[46748:45848:1206/200234.505:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[46748:42968:1206/200234.646:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[31636:29452:1206/200243.147:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-AFD44338A469601FB35D616EA74C4D5C will be ignored
+[49164:36840:1206/200245.313:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[49164:49592:1206/200245.353:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[49164:49592:1206/200245.353:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[49164:49592:1206/200245.354:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[46748:12932:1206/200246.159:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[46748:42968:1206/200246.473:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[46748:42968:1206/200246.474:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[46748:42968:1206/200246.474:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[46748:42968:1206/200246.474:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[46748:12932:1206/200246.488:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[37056:49236:1206/200248.135:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[37056:16680:1206/200248.276:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[37056:16680:1206/200248.276:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[37056:16680:1206/200248.276:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[37056:49236:1206/200251.521:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[15524:3164:1206/200501.334:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[46748:47092:1207/005329.494:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[44452:43320:1207/005329.602:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[46748:47092:1207/005329.629:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[44452:43320:1207/005329.664:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[46748:47092:1207/011545.111:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[44452:43320:1207/011545.116:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[46748:42968:1207/020832.692:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
